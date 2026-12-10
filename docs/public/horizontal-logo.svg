@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" fill="none" role="img" aria-label="机场节 JichangJ">
+  <rect x="2" y="2" width="40" height="40" rx="10" fill="#303438"/>
+  <path d="M8 13.5C8 11.843 9.343 10.5 11 10.5H33C34.657 10.5 36 11.843 36 13.5V18C34.343 18 33 19.343 33 21C33 22.657 34.343 24 36 24V30.5C36 32.157 34.657 33.5 33 33.5H11C9.343 33.5 8 32.157 8 30.5V24C9.657 24 11 22.657 11 21C11 19.343 9.657 18 8 18V13.5Z" fill="#FAF9F6"/>
+  <path d="M25 14.5V25C25 27.761 22.761 30 20 30C17.8 30 16.1 28.8 15.6 27" stroke="#CE5638" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="25" cy="14.5" r="2.2" fill="#CE5638"/>
+  <text x="52" y="22" fill="#292C30" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">机场节</text>
+  <text x="114" y="22" fill="#CE5638" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">JICHANGJ</text>
+  <text x="52" y="36" fill="#77746F" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="10.5" font-weight="500">精选好网络，订阅更有数</text>
+</svg>

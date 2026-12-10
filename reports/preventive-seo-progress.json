@@ -1,0 +1,27 @@
+{
+  "project": "机场节 JichangJ (https://jichangj.homes)",
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0",
+  "auditedAt": "2026-12-10T20:16:00+08:00",
+  "mode": "READ_ONLY_AUDIT",
+  "environment": {
+    "devDist": "docs/.vitepress/dist (indexable: false)",
+    "prodCandidate": "reports/prod-candidate (INDEXABLE=true)",
+    "previewServer": "http://localhost:4179/",
+    "nodeVersion": "24.11.1",
+    "vitepressVersion": "1.6.4",
+    "pagefindVersion": "1.6.0 Extended (zh-CN)"
+  },
+  "summaryCounts": {
+    "PASS": 23,
+    "FAIL": 0,
+    "WARN": 0,
+    "BLOCKED": 3,
+    "NOT_RUN": 3,
+    "N/A": 0
+  },
+  "weightedScore": {
+    "totalCoveragePercent": 81.33,
+    "testedProvisionalScore": 100.0,
+    "releaseGate": "LOCAL_PASS_READY_FOR_DEPLOY (0 P0, 0 P1, 0 P2; awaiting explicit production deploy & GSC/Bing verification)"
+  }
+}

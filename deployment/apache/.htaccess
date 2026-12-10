@@ -1,0 +1,50 @@
+# 机场节 JichangJ — Apache 静态托管规则（首选部署配置）
+# 适用于 VitePress 生成的目录型静态产物（docs/.vitepress/dist/）
+
+DirectoryIndex index.html
+Options -Indexes
+
+# 真实 404 页面（严禁将所有不存在路径回退到首页返回 200）
+ErrorDocument 404 /404.html
+
+# 正确 MIME 类型（确保 Pagefind WASM/JS 与 SVG/XML 正常解析）
+<IfModule mod_mime.c>
+  AddType application/xml .xml
+  AddType application/rss+xml .xml
+  AddType application/wasm .wasm
+  AddType application/javascript .js .mjs
+  AddType image/svg+xml .svg
+  AddType text/plain .txt
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 强制 HTTPS 与规范裸域 jichangj.homes（保留原路径与查询参数）
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.jichangj\.homes$ [NC]
+  RewriteRule ^ https://jichangj.homes%{REQUEST_URI} [R=301,L]
+
+  # 若访问目录缺失尾斜杠且对应目录下存在 index.html，规范化为带斜杠目录 URL
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.+)$ https://jichangj.homes/$1/ [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml application/xml application/rss+xml text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^robots\.txt$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+  <FilesMatch "^(sitemap|rss)\.xml$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>

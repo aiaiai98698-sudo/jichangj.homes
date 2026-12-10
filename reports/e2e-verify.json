@@ -1,0 +1,178 @@
+{
+  "testedAt": "2026-12-10",
+  "baseUrl": "http://127.0.0.1:63445",
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 820,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "status": "PASS"
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "status": "PASS"
+    }
+  ],
+  "functionalTests": [
+    {
+      "name": "J-Ledger computation & add row",
+      "status": "PASS"
+    },
+    {
+      "name": "BrandCompare multi-brand table",
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"光速云\"",
+      "hits": 30,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"Roxi\"",
+      "hits": 30,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"AMM\"",
+      "hits": 30,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"99元年付\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"147元\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"IEPL\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"Clash\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"Shadowrocket\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"ChatGPT\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "Pagefind search \"节点超时\"",
+      "hits": 16,
+      "status": "PASS"
+    },
+    {
+      "name": "EvidenceGallery 23 images",
+      "status": "PASS"
+    }
+  ],
+  "consoleErrors": [],
+  "httpChecks": [
+    {
+      "path": "/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/rss.xml",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/brands/guangsuyun/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/brands/roxi/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/deals/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/tools/subscription-ledger/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/evidence/",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/pagefind/pagefind.js",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "path": "/definitely-not-exist-404-check/",
+      "status": 404,
+      "ok": true
+    }
+  ]
+}

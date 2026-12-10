@@ -1,0 +1,57 @@
+:root {
+  /* Jubilee Editorial Palette */
+  --jj-bg: #FAF9F6;
+  --jj-surface: #FFFFFF;
+  --jj-accent: #CE5638;
+  --jj-accent-hover: #B44529;
+  --jj-accent-soft: #FCEEE9;
+  --jj-dark: #303438;
+  --jj-warm: #F6EDE4;
+  --jj-champagne: #F0C1A0;
+  --jj-ink: #292C30;
+  --jj-muted: #77746F;
+  --jj-border: #DED9D1;
+
+  /* Dark Network Observatory Tokens */
+  --jj-obs-bg: #101827;
+  --jj-obs-panel: #172235;
+  --jj-obs-panel-2: #1E2B40;
+  --jj-obs-border: #334155;
+  --jj-obs-grid: #29374B;
+  --jj-obs-text: #F1F5F9;
+  --jj-obs-muted: #B3C0D1;
+  --jj-obs-neutral: #8CA9D6;
+  --jj-obs-ok: #54C6A0;
+  --jj-obs-warn: #E7B96B;
+  --jj-obs-fail: #F08B94;
+  --jj-obs-unknown: #A0AABC;
+
+  /* Typography */
+  --jj-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --jj-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Layout & Elevation */
+  --jj-max-width: 1320px;
+  --jj-radius-sm: 8px;
+  --jj-radius-md: 14px;
+  --jj-radius-lg: 20px;
+  --jj-shadow-sm: 0 2px 8px rgba(41, 44, 48, 0.04);
+  --jj-shadow-md: 0 10px 28px rgba(41, 44, 48, 0.07);
+
+  /* Override VitePress defaults so no generic blue/purple leaks */
+  --vp-c-bg: var(--jj-bg);
+  --vp-c-bg-alt: var(--jj-warm);
+  --vp-c-bg-elv: var(--jj-surface);
+  --vp-c-bg-soft: var(--jj-warm);
+  --vp-c-text-1: var(--jj-ink);
+  --vp-c-text-2: #4A4945;
+  --vp-c-text-3: var(--jj-muted);
+  --vp-c-brand-1: var(--jj-accent);
+  --vp-c-brand-2: var(--jj-accent-hover);
+  --vp-c-brand-3: var(--jj-accent);
+  --vp-c-brand-soft: var(--jj-accent-soft);
+  --vp-c-border: var(--jj-border);
+  --vp-c-divider: var(--jj-border);
+  --vp-font-family-base: var(--jj-font-sans);
+  --vp-font-family-mono: var(--jj-font-mono);
+}

@@ -1,0 +1,26 @@
+{
+  "brandsCount": 34,
+  "recommendedCount": 15,
+  "otherBrandsCount": 19,
+  "rawPriceRowsCount": 231,
+  "parsedPlansCount": 231,
+  "couponsCount": 36,
+  "clientsCount": 28,
+  "aiToolsCount": 45,
+  "freeResourcesCount": 48,
+  "evidenceImagesCount": 23,
+  "keywordCounts": {
+    "brands": 816,
+    "clients": 336,
+    "aiTools": 540,
+    "freeResources": 576,
+    "total": 2268
+  },
+  "qaCounts": {
+    "brands": 204,
+    "clients": 84,
+    "aiTools": 135,
+    "freeResources": 144,
+    "total": 567
+  }
+}

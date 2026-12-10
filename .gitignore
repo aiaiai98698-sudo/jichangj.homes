@@ -1,0 +1,9 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+reports/prod-candidate/
+reports/staging-noindex/
+.DS_Store
+*.log
+.env
+.env.*

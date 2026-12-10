@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" fill="none" role="img" aria-label="机场节 JichangJ 深色标志">
+  <rect x="2" y="2" width="40" height="40" rx="10" fill="#CE5638"/>
+  <path d="M25 13V25.5C25 28.538 22.538 31 19.5 31C17.1 31 15.2 29.6 14.6 27.6" stroke="#FAF9F6" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="25" cy="13" r="2.5" fill="#F0C1A0"/>
+  <text x="52" y="22" fill="#FAF9F6" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5">机场节</text>
+  <text x="114" y="22" fill="#F0C1A0" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.6">JICHANGJ</text>
+  <text x="52" y="36" fill="#B3C0D1" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="10.5" font-weight="500">Jubilee · Journal · Journey</text>
+</svg>

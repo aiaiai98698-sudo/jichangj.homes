@@ -1,0 +1,14 @@
+{
+  "auditedAt": "2026-12-10",
+  "outDir": "docs/.vitepress/dist",
+  "indexableMode": true,
+  "totalHtmlPages": 77,
+  "sitemapUrlCount": 75,
+  "pagefindIndexed": true,
+  "counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0
+  },
+  "findings": []
+}

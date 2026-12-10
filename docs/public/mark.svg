@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 48 48" fill="none" role="img" aria-label="JichangJ 图标">
+  <rect x="2" y="2" width="44" height="44" rx="11" fill="#CE5638"/>
+  <path d="M29 13V28C29 31.866 25.866 35 22 35C18.9 35 16.5 33.2 15.6 30.6" stroke="#FAF9F6" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="29" cy="13" r="3" fill="#F0C1A0"/>
+  <circle cx="19" cy="21" r="2.2" fill="#FAF9F6"/>
+  <path d="M21.2 21H29" stroke="#F0C1A0" stroke-width="1.8" stroke-dasharray="2 2" stroke-linecap="round"/>
+</svg>

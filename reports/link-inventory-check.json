@@ -1,0 +1,1412 @@
+{
+  "summary": {
+    "mode": "dry-run",
+    "checkedAt": "2026-12-10",
+    "totalExternalUrls": 155,
+    "syntaxValidCount": 155,
+    "syntaxInvalidCount": 0,
+    "countsByKind": {
+      "brand_affiliate": 34,
+      "client_official": 28,
+      "ai_official": 45,
+      "resource_official": 48
+    }
+  },
+  "results": [
+    {
+      "kind": "brand_affiliate",
+      "name": "光速云",
+      "slug": "guangsuyun",
+      "url": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "暮光加速",
+      "slug": "twilight",
+      "url": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "飞猫云",
+      "slug": "flycat",
+      "url": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "微风网络",
+      "slug": "breezenet",
+      "url": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "大佬云",
+      "slug": "dalaoyun",
+      "url": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "星岛梦",
+      "slug": "xingdaomeng",
+      "url": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "极连云",
+      "slug": "jilianyun",
+      "url": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "速界",
+      "slug": "speedworld",
+      "url": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "隐形人",
+      "slug": "invisible",
+      "url": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "U1S1",
+      "slug": "u1s1",
+      "url": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "唯兔云",
+      "slug": "weitu",
+      "url": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "光年梯",
+      "slug": "guangnianti",
+      "url": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "快狸",
+      "slug": "kuaili",
+      "url": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "二猫云",
+      "slug": "ermaoyun",
+      "url": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "Roxi",
+      "slug": "roxi",
+      "url": "https://www.roxi123.us/leon",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "小明 Cloud",
+      "slug": "xiaoming-cloud",
+      "url": "https://gs.xiaomingtg.com",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "无忧链接",
+      "slug": "worryfree",
+      "url": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "Firefly",
+      "slug": "firefly",
+      "url": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "宇宙云",
+      "slug": "yuzoucloud",
+      "url": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "灵猫网络",
+      "slug": "civetnet",
+      "url": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "一翻云",
+      "slug": "yifanyun",
+      "url": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "SOGO云",
+      "slug": "sogoyun",
+      "url": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "可信云",
+      "slug": "kexinyun",
+      "url": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "闪跃",
+      "slug": "flashleap",
+      "url": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "全球云",
+      "slug": "globalcloud",
+      "url": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "闪电鼠",
+      "slug": "shandianshu",
+      "url": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "云界线",
+      "slug": "yunjiexian",
+      "url": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "榴莲云",
+      "slug": "liulianyun",
+      "url": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "神行加速",
+      "slug": "shenxing",
+      "url": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "环球梯",
+      "slug": "huanqiuti",
+      "url": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "梯子云",
+      "slug": "tiziyun",
+      "url": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "灵动云",
+      "slug": "lingdongcloud",
+      "url": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "浪网",
+      "slug": "wavenet",
+      "url": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "brand_affiliate",
+      "name": "边缘节点",
+      "slug": "edgenova",
+      "url": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Clash Verge Rev",
+      "slug": "clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "v2rayN",
+      "slug": "v2rayn",
+      "url": "https://github.com/2dust/v2rayN",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "FlClash",
+      "slug": "flclash",
+      "url": "https://github.com/concord-net/FlClash",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Clash Nyanpasu",
+      "slug": "clash-nyanpasu",
+      "url": "https://github.com/LibNyanpasu/clash-nyanpasu",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Hiddify、Hiddify App",
+      "slug": "hiddify",
+      "url": "https://github.com/hiddify/hiddify-app",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Karing",
+      "slug": "karing",
+      "url": "https://github.com/KaringX/karing",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Clash Mi",
+      "slug": "clash-mi",
+      "url": "https://github.com/KaringX/clashmi",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Mihomo Party、Clash Party",
+      "slug": "clash-party",
+      "url": "https://github.com/mihomo-party-org/clash-party",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "v2rayNG",
+      "slug": "v2rayng",
+      "url": "https://github.com/2dust/v2rayNG",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Clash Meta for Android、CMFA",
+      "slug": "clash-meta-for-android",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "NekoBox for Android、NekoBox",
+      "slug": "nekobox-android",
+      "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "SFA、sing-box for Android",
+      "slug": "sing-box-android",
+      "url": "https://sing-box.sagernet.org/clients/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Shadowrocket、小火箭",
+      "slug": "shadowrocket",
+      "url": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Stash",
+      "slug": "stash",
+      "url": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Quantumult X、圈X、圈 X",
+      "slug": "quantumult-x",
+      "url": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Surge 5、Surge iOS",
+      "slug": "surge-ios",
+      "url": "https://apps.apple.com/us/app/surge-5/id1442620678",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "SFI、sing-box（SFI）",
+      "slug": "sing-box-ios",
+      "url": "https://sing-box.sagernet.org/clients/apple/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Streisand",
+      "slug": "streisand",
+      "url": "https://apps.apple.com/us/app/streisand/id6450534064",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Potatso",
+      "slug": "potatso",
+      "url": "https://apps.apple.com/us/app/potatso/id1239860606",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "OneClick",
+      "slug": "oneclick",
+      "url": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Surge Mac",
+      "slug": "surge-mac",
+      "url": "https://nssurge.com/support/mac/release-notes/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "SFM、sing-box for macOS",
+      "slug": "sing-box-macos",
+      "url": "https://sing-box.sagernet.org/clients/apple/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "v2rayA",
+      "slug": "v2raya",
+      "url": "https://github.com/v2rayA/v2rayA",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+      "slug": "sing-box-desktop",
+      "url": "https://sing-box.sagernet.org/clients/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "OpenClash",
+      "slug": "openclash",
+      "url": "https://github.com/vernesong/OpenClash",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "PassWall2、luci-app-passwall2",
+      "slug": "passwall2",
+      "url": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "Nikki、luci-app-nikki",
+      "slug": "nikki",
+      "url": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "client_official",
+      "name": "HomeProxy",
+      "slug": "homeproxy",
+      "url": "https://github.com/immortalwrt/homeproxy",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "ChatGPT",
+      "slug": "ai-chatgpt",
+      "url": "https://chatgpt.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Claude",
+      "slug": "ai-claude",
+      "url": "https://claude.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Gemini",
+      "slug": "ai-gemini",
+      "url": "https://gemini.google.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Grok",
+      "slug": "ai-grok",
+      "url": "https://grok.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "DeepSeek",
+      "slug": "ai-deepseek",
+      "url": "https://chat.deepseek.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Kimi",
+      "slug": "ai-kimi",
+      "url": "https://www.kimi.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "千问（Qwen）",
+      "slug": "ai-qwen",
+      "url": "https://www.qianwen.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "豆包",
+      "slug": "ai-doubao",
+      "url": "https://www.doubao.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "腾讯元宝",
+      "slug": "ai-yuanbao",
+      "url": "https://yuanbao.tencent.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Microsoft Copilot",
+      "slug": "ai-microsoft-copilot",
+      "url": "https://copilot.microsoft.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "OpenAI Codex",
+      "slug": "ai-codex",
+      "url": "https://github.com/openai/codex",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Google Antigravity",
+      "slug": "ai-antigravity",
+      "url": "https://antigravity.google/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Claude Code",
+      "slug": "ai-claude-code",
+      "url": "https://code.claude.com/docs/en/overview",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Cursor",
+      "slug": "ai-cursor",
+      "url": "https://cursor.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "GitHub Copilot",
+      "slug": "ai-github-copilot",
+      "url": "https://github.com/features/copilot",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Devin Desktop（原Windsurf）",
+      "slug": "ai-devin-desktop",
+      "url": "https://devin.ai/desktop",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Google AI Studio",
+      "slug": "ai-google-ai-studio",
+      "url": "https://aistudio.google.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Perplexity",
+      "slug": "ai-perplexity",
+      "url": "https://www.perplexity.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Gemini Notebook（原NotebookLM）",
+      "slug": "ai-notebooklm",
+      "url": "https://workspace.google.com/products/gemini-notebook/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Elicit",
+      "slug": "ai-elicit",
+      "url": "https://elicit.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Consensus",
+      "slug": "ai-consensus",
+      "url": "https://consensus.app/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Midjourney",
+      "slug": "ai-midjourney",
+      "url": "https://www.midjourney.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "ChatGPT Image",
+      "slug": "ai-chatgpt-image",
+      "url": "https://chatgpt.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Adobe Firefly",
+      "slug": "ai-adobe-firefly",
+      "url": "https://firefly.adobe.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Canva AI",
+      "slug": "ai-canva-ai",
+      "url": "https://www.canva.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "FLUX",
+      "slug": "ai-flux",
+      "url": "https://bfl.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Ideogram",
+      "slug": "ai-ideogram",
+      "url": "https://ideogram.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Runway",
+      "slug": "ai-runway",
+      "url": "https://runway.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Google Flow",
+      "slug": "ai-google-flow",
+      "url": "https://labs.google/fx/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "可灵AI",
+      "slug": "ai-kling-ai",
+      "url": "https://klingai.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "即梦AI",
+      "slug": "ai-jimeng",
+      "url": "https://jimeng.jianying.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Sora（历史档案）",
+      "slug": "ai-sora",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "ElevenLabs",
+      "slug": "ai-elevenlabs",
+      "url": "https://elevenlabs.io/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Suno",
+      "slug": "ai-suno",
+      "url": "https://suno.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Udio",
+      "slug": "ai-udio",
+      "url": "https://www.udio.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Notion AI",
+      "slug": "ai-notion-ai",
+      "url": "https://www.notion.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Gamma",
+      "slug": "ai-gamma",
+      "url": "https://gamma.app/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "DeepL",
+      "slug": "ai-deepl",
+      "url": "https://www.deepl.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Grammarly",
+      "slug": "ai-grammarly",
+      "url": "https://www.grammarly.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Ollama",
+      "slug": "ai-ollama",
+      "url": "https://ollama.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "LM Studio",
+      "slug": "ai-lm-studio",
+      "url": "https://lmstudio.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Hugging Face",
+      "slug": "ai-hugging-face",
+      "url": "https://huggingface.co/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "OpenRouter",
+      "slug": "ai-openrouter",
+      "url": "https://openrouter.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "Dify",
+      "slug": "ai-dify",
+      "url": "https://dify.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "ai_official",
+      "name": "n8n",
+      "slug": "ai-n8n",
+      "url": "https://n8n.io/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Cloudflare Speed Test",
+      "slug": "cloudflare-speed-test",
+      "url": "https://speed.cloudflare.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "FAST.com",
+      "slug": "fast-com",
+      "url": "https://fast.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Google Public DNS",
+      "slug": "google-public-dns",
+      "url": "https://developers.google.com/speed/public-dns",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "RIPEstat",
+      "slug": "ripestat",
+      "url": "https://stat.ripe.net/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Proton VPN Free",
+      "slug": "proton-vpn-free",
+      "url": "https://protonvpn.com/free-vpn",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Windscribe Free",
+      "slug": "windscribe-free",
+      "url": "https://windscribe.com/features/use-for-free",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Google Search Console",
+      "slug": "google-search-console",
+      "url": "https://search.google.com/search-console/about",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Bing Webmaster Tools",
+      "slug": "bing-webmaster-tools",
+      "url": "https://www.bing.com/webmasters/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "PageSpeed Insights",
+      "slug": "pagespeed-insights",
+      "url": "https://pagespeed.web.dev/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Rich Results Test",
+      "slug": "rich-results-test",
+      "url": "https://search.google.com/test/rich-results",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Schema Markup Validator",
+      "slug": "schema-validator",
+      "url": "https://validator.schema.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "W3C Markup Validator",
+      "slug": "w3c-validator",
+      "url": "https://validator.w3.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "GitHub Pages",
+      "slug": "github-pages",
+      "url": "https://pages.github.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Cloudflare Pages",
+      "slug": "cloudflare-pages",
+      "url": "https://pages.cloudflare.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Astro",
+      "slug": "astro",
+      "url": "https://astro.build/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "VitePress",
+      "slug": "vitepress",
+      "url": "https://vitepress.dev/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Pagefind",
+      "slug": "pagefind",
+      "url": "https://pagefind.app/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Unsplash",
+      "slug": "unsplash",
+      "url": "https://unsplash.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Pexels",
+      "slug": "pexels",
+      "url": "https://www.pexels.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Pixabay",
+      "slug": "pixabay",
+      "url": "https://pixabay.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Google Fonts",
+      "slug": "google-fonts",
+      "url": "https://fonts.google.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Lucide",
+      "slug": "lucide",
+      "url": "https://lucide.dev/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "unDraw",
+      "slug": "undraw",
+      "url": "https://undraw.co/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "PDF24 Tools",
+      "slug": "pdf24",
+      "url": "https://tools.pdf24.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Squoosh",
+      "slug": "squoosh",
+      "url": "https://squoosh.app/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Photopea",
+      "slug": "photopea",
+      "url": "https://www.photopea.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "diagrams.net / draw.io",
+      "slug": "drawio",
+      "url": "https://app.diagrams.net/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Excalidraw",
+      "slug": "excalidraw",
+      "url": "https://excalidraw.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "LibreOffice",
+      "slug": "libreoffice",
+      "url": "https://www.libreoffice.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "7-Zip",
+      "slug": "7zip",
+      "url": "https://www.7-zip.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "VLC media player",
+      "slug": "vlc",
+      "url": "https://www.videolan.org/vlc/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "OBS Studio",
+      "slug": "obs",
+      "url": "https://obsproject.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "GIMP",
+      "slug": "gimp",
+      "url": "https://www.gimp.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Inkscape",
+      "slug": "inkscape",
+      "url": "https://inkscape.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Audacity",
+      "slug": "audacity",
+      "url": "https://www.audacityteam.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "MDN Web Docs",
+      "slug": "mdn",
+      "url": "https://developer.mozilla.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "freeCodeCamp",
+      "slug": "freecodecamp",
+      "url": "https://www.freecodecamp.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "MIT OpenCourseWare",
+      "slug": "mit-ocw",
+      "url": "https://ocw.mit.edu/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Khan Academy",
+      "slug": "khan-academy",
+      "url": "https://www.khanacademy.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "OpenStax",
+      "slug": "openstax",
+      "url": "https://openstax.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Project Gutenberg",
+      "slug": "project-gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "ChatGPT Free",
+      "slug": "chatgpt-free",
+      "url": "https://chatgpt.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Claude Free",
+      "slug": "claude-free",
+      "url": "https://claude.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Gemini",
+      "slug": "gemini-free",
+      "url": "https://gemini.google.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Perplexity",
+      "slug": "perplexity-free",
+      "url": "https://www.perplexity.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "Ollama",
+      "slug": "ollama",
+      "url": "https://ollama.com/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    },
+    {
+      "kind": "resource_official",
+      "name": "LM Studio",
+      "slug": "lm-studio",
+      "url": "https://lmstudio.ai/",
+      "valid": true,
+      "issues": [],
+      "liveStatus": "NOT_RUN_DRY_RUN"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "issueId": "V2-HEAD-JSONLD-SSR-01",
+    "severity": "P1",
+    "checkId": "HEAD-02",
+    "scope": "76 个非 404 构建 HTML 页面（全站文章、品牌、专题及首页）",
+    "url": "/* (76 pages)",
+    "file": "docs/.vitepress/theme/Layout.vue",
+    "selector": "script[type=\"application/ld+json\"]",
+    "expected": "初始静态 SSR HTML <head> 或 body 中包含合法可解析的 JSON-LD 对象（含 Organization / WebSite / Article / FAQPage 等与正文一致的结构化数据）",
+    "actual": "Vue 3 SSR 在序列化 <component :is=\"'script'\" v-html=\"jsonLdPayload\" /> 时未将 v-html 写入静态标签体，导致初始 HTML 中出现 <script type=\"application/ld+json\"></script>（0 字节空标签，仅客户端 JS Hydration 后填充）",
+    "evidencePath": "reports/site-url-inventory.csv; docs/.vitepress/dist/recommend/index.html",
+    "status": "PASS_AFTER_V6_FIX",
+    "retestOutcome": "2026-12-10 复测通过：V6.0 已迁移至 docs/.vitepress/theme/seoSchema.ts 与 config.ts transformHead，并保留 Layout 仅输出 Breadcrumb UI。复测 76 个非 404 HTML 均于首包 <head> 输出合法非空 JSON-LD（jsonLdIssues: 0）。",
+    "recommendedFix": "使用 V6.0 修复：将 JSON-LD 生成逻辑从 Layout.vue 运行时模板迁至 docs/.vitepress/config.ts 的 transformHead 钩子，通过 ['script', { type: 'application/ld+json' }, JSON.stringify(payload)] 在构建期直出 SSR <head>，并移除 Layout.vue 第 422 行重复动态标签。",
+    "retest": "重新执行 npm run build 后，使用 cheerio 检查全部 76 份 dist HTML 初始静态文本中的 script[type=\"application/ld+json\"] 均应为合法非空 JSON.parse 可解析对象，且含 FAQPage 时与正文问答一致。",
+    "rollback": "如遇单个页面 Frontmatter 元数据序列化异常，可按页面回退或针对性捕获 try/catch，不影响页面正文本体构建。"
+  },
+  {
+    "issueId": "V2-GEO-BROKEN-ANCHORS-01",
+    "severity": "P2",
+    "checkId": "GEO-04",
+    "scope": "8 处跨页/同页 #fragment 锚点链接（共 4 个源页面）",
+    "url": "/knowledge/, /pricing/, /resources/, /shopping-guide/",
+    "file": "scripts/build_l1_pillars.py (及对应 docs/*/index.md)",
+    "selector": "a[href*=\"#\"]",
+    "expected": "所有站内带 #fragment 锚点的链接均应精确命中目标 HTML 中的 id 属性，点击可直接平滑滚动定位到对应软件/资源卡片",
+    "actual": "共发现 8 处锚点名称与实际客户端/免费资源实体 ID 存在拼写差异：/clients/#sing-box-for-macos (实为 #sing-box-macos)、/clients/#surge-5 (3处，实为 #surge-ios)、/resources/#schema-markup-validator (实为 #schema-validator)、/resources/#w3c-markup-validator (实为 #w3c-validator)、/resources/#7-zip (实为 #7zip)、/resources/#obs-studio (实为 #obs)",
+    "evidencePath": "docs/.vitepress/dist/clients/index.html; docs/.vitepress/dist/resources/index.html",
+    "status": "PASS_AFTER_V6_FIX",
+    "retestOutcome": "2026-12-10 复测通过：已同步修正 build_l1_pillars.py 与 docs/shopping-guide/index.md 全部 8 处历史预测锚点，并在 audit-prelaunch-seo.mjs 增加强制锚点断链扫描。复测全站 77 页 brokenAnchors 归 0。",
+    "recommendedFix": "使用 V6.0 修复：在 build_l1_pillars.py（及对应生成文章）中将这 8 处历史预测锚点修正为实体真实 id（#sing-box-macos、#surge-ios、#schema-validator、#w3c-validator、#7zip、#obs），或在 DirectoryExplorer 中同步提供别名 id 兼容。",
+    "retest": "重建后扫描全站 77 页所有内部 a[href*=\"#\"]，断言 brokenAnchors 计数严格归 0。",
+    "rollback": "纯静态链接字符校正，出现异常仅需回退对应 Markdown/脚本行即可。"
+  },
+  {
+    "issueId": "V2-OPS-PROD-CRAWL-BLOCKED",
+    "severity": "P3",
+    "checkId": "CRAWL-06 / GEO-05 / TECH-05",
+    "scope": "线上生产环境（Apache / Cloudflare Pages）与第三方搜索平台",
+    "url": "https://jichangj.homes/*",
+    "file": "deployment/apache/.htaccess; docs/public/_headers",
+    "selector": "N/A",
+    "expected": "授权正式发布后验证公网 200/301/404、HTTPS、Core Web Vitals CrUX 及 GSC/Bing 索引状态",
+    "actual": "受限于本地开发未授权部署原则，本轮所有真实公网请求、线上爬虫验证与现场 CrUX 均未运行",
+    "evidencePath": "reports/prod-candidate/",
+    "status": "BLOCKED",
+    "recommendedFix": "在获得正式部署授权后按 prelaunch-final-report.md 第 3 节上线验证清单依次复测线上 HTTP 响应与站长平台接入。",
+    "retest": "上线后运行 curl、Lighthouse 与 Search Console 网址检查核验。",
+    "rollback": "如有上线异常可立即切回 INDEXABLE=false 或维护页。"
+  }
+]
